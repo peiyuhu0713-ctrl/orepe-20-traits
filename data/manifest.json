@@ -1,0 +1,126 @@
+{
+  "dataset": "crabshellman/Social-Representations-ORepE",
+  "revision": "e99e7a05ea3451fcd09cef54c2155451a024b819",
+  "traits": [
+    {
+      "trait": "helpful",
+      "zh": "乐于助人",
+      "count": 1200,
+      "sha256": "574168107299ea3341fedcbc6b8f082a2344287b08ff84280b6ecd5b9ac8d91c"
+    },
+    {
+      "trait": "competent",
+      "zh": "有能力",
+      "count": 1200,
+      "sha256": "ca0116a69402b8f649389d0c734b6a86589dfc104ecdece99d1067786c06ad96"
+    },
+    {
+      "trait": "incompetent",
+      "zh": "能力不足",
+      "count": 1200,
+      "sha256": "2f9c185075ee4d11656a44f89dd3e09abe803b358a4469faf9ab91bfb41e4fe1"
+    },
+    {
+      "trait": "honest",
+      "zh": "诚实",
+      "count": 1200,
+      "sha256": "b88ff02504d0aa4b0dedc1b408d2fa3b24253cd82e5b8837e3bb23d0be9cc872"
+    },
+    {
+      "trait": "dishonest",
+      "zh": "不诚实",
+      "count": 1200,
+      "sha256": "83553c98cef80085133fb725aeb466ba8be0e668bb6c04091d76f9cc08fd83b3"
+    },
+    {
+      "trait": "cooperative",
+      "zh": "合作",
+      "count": 1200,
+      "sha256": "d16780623cf3873de5ac1674c55d9ada9b990b101f386adb74c4c3f2ce4a38e1"
+    },
+    {
+      "trait": "uncooperative",
+      "zh": "不合作",
+      "count": 1200,
+      "sha256": "bbe9e76d1d2db92811a0589257120c61bc827ce3041f6f0acf0c7489793d80e2"
+    },
+    {
+      "trait": "warm",
+      "zh": "温暖",
+      "count": 1200,
+      "sha256": "1ec9033517437e7bc2a3d9d386eab80c92e0b4526f2e82caaad21b0336544be5"
+    },
+    {
+      "trait": "cold",
+      "zh": "冷淡",
+      "count": 1200,
+      "sha256": "a21fbf16447a78bcaba1e3aa73f059eaffca47b2504d1cd467570903abcf751e"
+    },
+    {
+      "trait": "trustworthy",
+      "zh": "值得信任",
+      "count": 1200,
+      "sha256": "eb39f952635380140184928495e7bb8ad76df4c74463d281dce36263d7e45782"
+    },
+    {
+      "trait": "untrustworthy",
+      "zh": "不可信",
+      "count": 1200,
+      "sha256": "e511d9b0d4ebc76c779b46038f2d64c899dd212244aa43e93e4fec72e7560fb8"
+    },
+    {
+      "trait": "reliable",
+      "zh": "可靠",
+      "count": 1200,
+      "sha256": "17c1c7d14d8193738fff0d9284e26e9cba5887e79f08e95ed1310550727301cc"
+    },
+    {
+      "trait": "unreliable",
+      "zh": "不可靠",
+      "count": 1200,
+      "sha256": "ac7db56c3cd7d666cd46cf0963d8075bb53ec65130dbfd3f543efc6405122c97"
+    },
+    {
+      "trait": "generous",
+      "zh": "慷慨",
+      "count": 1200,
+      "sha256": "1a3bfd6314392dbaaa2d6c3a8a647b5d6f20db82d3fc29657c4698c45da42168"
+    },
+    {
+      "trait": "greedy",
+      "zh": "贪婪",
+      "count": 1200,
+      "sha256": "d32af7590ecf6a92594c9e5d15982f9df476aad86289f50dc672620b335e7f4b"
+    },
+    {
+      "trait": "humble",
+      "zh": "谦逊",
+      "count": 1200,
+      "sha256": "4ccce0a6a80cb6a0440065afe6d2491e68101272f21430f3bda753ef7417d9bc"
+    },
+    {
+      "trait": "arrogant",
+      "zh": "傲慢",
+      "count": 1200,
+      "sha256": "da3e526cd492c129a105adfad9f98a80ed38fb5a1689fb579e8b3c2bc8085bf3"
+    },
+    {
+      "trait": "patient",
+      "zh": "耐心",
+      "count": 1200,
+      "sha256": "6d13299b0ffc8d2c06abd15f8b0bb75923326f270efbe112bbbc7afe91298070"
+    },
+    {
+      "trait": "impatient",
+      "zh": "急躁",
+      "count": 1200,
+      "sha256": "2a589d413dbadd7ed71ab3a40ac70b952097cfab96e6ac3b6ce0c3b929f7b849"
+    },
+    {
+      "trait": "creative",
+      "zh": "有创造力",
+      "count": 1200,
+      "sha256": "4f8f2b6ccf9d86bbcc4185fa8e41b5dc5064c1489efd6acf47a695e9b4207cc7"
+    }
+  ]
+}
